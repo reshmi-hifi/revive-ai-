@@ -1,0 +1,9 @@
+mediapipe>=0.10
+opencv-python>=4.9
+librosa>=0.10
+numpy>=1.24
+moviepy>=1.0.3
+flask>=3.0
+scipy>=1.11
+noise
+imageio[ffmpeg]
